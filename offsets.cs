@@ -1,5 +1,5 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-11-30 09:05:35.256530800 UTC
+// 2026-11-30 09:13:36.852311600 UTC
 
 namespace CS2Dumper.Offsets {
     // Module: client.dll
@@ -13,7 +13,11 @@ namespace CS2Dumper.Offsets {
         public const nint dwGlowManager = 0x255B110;
         public const nint dwLocalPlayerController = 0x2536300;
         public const nint dwLocalPlayerPawn = 0x255EAB8;
+        public const nint dwPlantedC4 = 0x24C4F68;
         public const nint dwPrediction = 0x255E9C0;
+        public const nint dwSensitivity = 0x255BC48;
+        public const nint dwSensitivity_sensitivity = 0x58;
+        public const nint dwServerConfirmedReservation = 0x2575748;
         public const nint dwViewAngles = 0x2574BE8;
         public const nint dwViewMatrix = 0x25643D0;
         public const nint dwViewRender = 0x2564D98;
@@ -44,5 +48,6 @@ namespace CS2Dumper.Offsets {
     // Module: soundsystem.dll
     public static class SoundsystemDll {
         public const nint dwSoundSystem = 0x532470;
+        public const nint dwSoundSystem_engineViewData = 0x6C;
     }
 }

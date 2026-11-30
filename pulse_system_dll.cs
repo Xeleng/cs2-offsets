@@ -1,5 +1,5 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-11-30 09:05:35.256530800 UTC
+// 2026-11-30 09:13:36.852311600 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: pulse_system.dll
