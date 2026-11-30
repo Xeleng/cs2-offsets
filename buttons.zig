@@ -1,24 +1,24 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-10-27 22:18:04.255255100 UTC
+// 2026-11-30 09:05:35.256530800 UTC
 
 pub const cs2_dumper = struct {
     // Module: client.dll
     pub const buttons = struct {
-        pub const attack: usize = 0x2235ED0;
-        pub const attack2: usize = 0x2235F60;
-        pub const back: usize = 0x22361A0;
-        pub const duck: usize = 0x2236470;
-        pub const forward: usize = 0x2236110;
-        pub const jump: usize = 0x22363E0;
-        pub const left: usize = 0x2236230;
-        pub const lookatweapon: usize = 0x257D6A0;
-        pub const reload: usize = 0x2235E40;
-        pub const right: usize = 0x22362C0;
-        pub const showscores: usize = 0x257D580;
-        pub const sprint: usize = 0x2235DB0;
-        pub const turnleft: usize = 0x2235FF0;
-        pub const turnright: usize = 0x2236080;
-        pub const use: usize = 0x2236350;
-        pub const zoom: usize = 0x257D610;
+        pub const attack: usize = 0x222E980;
+        pub const attack2: usize = 0x222EA10;
+        pub const back: usize = 0x222EC50;
+        pub const duck: usize = 0x222EF20;
+        pub const forward: usize = 0x222EBC0;
+        pub const jump: usize = 0x222EE90;
+        pub const left: usize = 0x222ECE0;
+        pub const lookatweapon: usize = 0x2574480;
+        pub const reload: usize = 0x222E8F0;
+        pub const right: usize = 0x222ED70;
+        pub const showscores: usize = 0x2574360;
+        pub const sprint: usize = 0x222E860;
+        pub const turnleft: usize = 0x222EAA0;
+        pub const turnright: usize = 0x222EB30;
+        pub const use: usize = 0x222EE00;
+        pub const zoom: usize = 0x25743F0;
     };
 };

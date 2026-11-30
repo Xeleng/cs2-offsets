@@ -1,5 +1,5 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-10-27 22:18:04.255255100 UTC
+// 2026-11-30 09:05:35.256530800 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: worldrenderer.dll
