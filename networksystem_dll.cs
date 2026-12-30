@@ -1,5 +1,5 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-11-30 09:13:36.852311600 UTC
+// 2026-12-30 20:21:42.547246300 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: networksystem.dll
