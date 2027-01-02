@@ -1,5 +1,5 @@
 // Generated using https://github.com/Xeleng/cs2-dumper
-// 2026-12-30 20:21:42.547246300 UTC
+// 2027-01-02 02:42:22.567646800 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: host.dll
